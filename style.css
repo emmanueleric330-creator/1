@@ -1,0 +1,101 @@
+/* Basic reset and font settings */
+body{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 2pc 4pc;
+    padding: ;
+    color: #333;
+    background-color: rgba(240, 248, 255, 0.974);
+}
+
+/* Header Styling */
+.header {
+    display: flex;
+    background-color: black;
+    padding: 1.5em;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-ab{
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    padding: 0;
+    margin: 0 auto;
+}
+.nav{
+    display: flex;
+    justify-content: start;
+    text-decoration: none;
+    color: white;
+    margin-right: 20px;
+}
+
+.class{
+    background-color: white;
+    padding-top: 1pc;
+}
+#eric{
+    display: flex;
+    justify-content: center;
+    background-color: lightblue;
+    font-size: 3em;
+    padding: 4em;
+
+}
+#last-part{
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer {
+    background-color: rgb(24, 24, 24);
+    padding: 40px 20px;
+     border-radius: 9px;
+    
+}
+
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    color: white;
+}
+
+.footer-section {
+    margin-bottom: 20px;
+    color: white;
+}
+
+.footer-section h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    color: white;
+}
+
+.footer-section li a {
+    text-decoration: none;
+    color: #666;
+    display: block;
+    margin-bottom: 5px;
+    color: white;
+}
+
+.logo-small {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.social-icons {
+    /* Styles for social media icons */
+}
